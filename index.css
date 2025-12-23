@@ -42,7 +42,11 @@ button {
 #save-btn{
  background :#1c7947;
 }
+#reset-btn{
+    bacground: #Ff4500;
+}
 
 #save-el{
     font-weight : bold;
+
 }
